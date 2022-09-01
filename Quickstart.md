@@ -13,7 +13,7 @@ _**Tip**_:
 By enabling precision placement in the chromapper settings, you can hold down the designated key _(Q by default)_
 to place notes freely, and this will allow you to more precisely manipulate how the curve looks.
 
-**Quick Menu**
+**Quick Menu**    
 By selecting only two notes a quick menu will appear to the right of the normal menu.    
 Contains a few different "presets" for how the curve will look. Most commonly used are SineOut and CubicOut    
 If rotate is set to false, both notes must have the same cut direction.    
