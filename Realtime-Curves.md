@@ -21,6 +21,12 @@ If Rotate and Force are checked in the paul menu, the curve will use the rotatio
 You can change the rotation either by typing in the value in the Point Settings or by holding down **Alt** and **scrolling**    
 ![ForceRotations](https://i.imgur.com/5X63tKK.gif)
 
+## Scale Curve    
+Like position, the scale can also be changed over the course of the poodle.    
+Either type in the values in the Point Settings, or by using the shortcuts:    
+- hold down **alt+shift** and **scroll** to change the height, 
+- hold down **alt+crtl** and **scroll** to change the width,     
+![scalescrolling](https://i.imgur.com/P9ZVzyQ.gif)
 
 # Point Settings
 When clicking on one of the pink points, a second menu will show up next to the paul menu. This menu allows you to see and change the parameters of the selected point. Clicking on any of the numbers will open up a dialog box for you to input the new value.
