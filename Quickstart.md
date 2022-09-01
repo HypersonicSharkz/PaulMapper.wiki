@@ -1,16 +1,16 @@
-## **Press f10 to open the menu**   
+**Press f10 to open the menu**   
 Here you can change settings like precision
 See more ~here  
 
-## **Select two identical notes and press f9 to create a normal paul**    
+**Select two identical notes and press f9 to create a normal paul**    
 ![Normal Paul](https://i.imgur.com/WkS0ITR.gif)    
 
-## **Select two or more notes and press f12 to create a poodle**    
+**Select two or more notes and press f12 to create a poodle**    
 ![Simple Poodle](https://i.imgur.com/nQMPOQt.gif)    
 Now you can drag around the pink points to change the curve    
 More details can be found ~here
 
-## Quick Menu
+**Quick Menu**
 By selecting only two note a quick menu will appear to the right of the normal menu.    
 Contains a few different "presets" for how the curve will look. Most commonly used are SineOut and CubicOut    
 If rotate is set to false, both notes must have same cut direction.    
