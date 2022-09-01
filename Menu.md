@@ -9,7 +9,7 @@
 **_Rotate_**: Will make the poodle automatically find a rotation of each note, if false all the notes will have the same rotation as the first note<br>
 **_Force_**: Will use the rotations of the points to smoothly rotate each note in the poodle, see example ~here<br><br>
 **_Fake Walls_**: When creating walls it will set then to fake and uninteractable<br><br>
-**_Transition_**: The default value for transitions, see more ~here<br>
+**_Transition_**: The default value for transitions, see more [Here](https://github.com/HypersonicSharkz/PaulMapper/wiki/_new#dot-point)<br>
 **_Keep Rotation_**: if set to true it will make the dots in the transition have the normal rotation as if it was a normal poodle, see example ~here<br><br>
 **_Find All Pauls_**: When pressed, will find every paul in the map, and expand the menu with new buttons that will allow you to navigate between all the pauls in the map <br>
 **_Select Current_**: Will select the closest paul and all of its notes, remember to click Find All Pauls first, or else it might not select the correct one. <br><br>
