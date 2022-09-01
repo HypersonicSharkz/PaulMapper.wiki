@@ -9,9 +9,7 @@ See more [Here](https://github.com/HypersonicSharkz/PaulMapper/wiki/Menu#menu-se
 ![Simple Poodle](https://i.imgur.com/nQMPOQt.gif)    
 Now you can drag around the pink points to change the curve    
 More details can be found [Here](https://github.com/HypersonicSharkz/PaulMapper/wiki/Realtime-Curves#poodles)   
-_**Tip**_:
-By enabling precision placement in the chromapper settings, you can hold down the designated key _(Q by default)_
-to place notes freely, and this will allow you to more precisely manipulate how the curve looks.
+
 
 **Quick Menu**    
 By selecting only two notes a quick menu will appear to the right of the normal menu.    
