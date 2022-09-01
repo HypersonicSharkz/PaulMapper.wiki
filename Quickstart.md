@@ -1,6 +1,6 @@
 **Press f10 to open the menu**   
 Here you can change settings like precision
-See more ~here  
+See more [Here](https://github.com/HypersonicSharkz/PaulMapper/wiki/Menu#menu-settings) 
 
 **Select two identical notes and press f9 to create a normal paul**    
 ![Normal Paul](https://i.imgur.com/WkS0ITR.gif)    
