@@ -18,12 +18,12 @@ If at least two notes are colored with chroma it will make a gradient between th
 
 ## Forced Rotations
 If Rotate and Force are checked in the paul menu, the curve will use the rotations of the points to smoothly rotate each note in the poodle.    
-You can change the rotation either by typing in the value in the Point Settings or by holding down **Alt** and **scrolling**    
+You can change the rotation either by typing in the value in the [Point Settings](https://github.com/HypersonicSharkz/PaulMapper/wiki/Realtime-Curves#point-settings) or by holding down **Alt** and **scrolling**    
 ![ForceRotations](https://i.imgur.com/5X63tKK.gif)
 
 ## Scale Curve    
 Like position, the scale can also be changed over the course of the poodle.    
-Either type in the values in the Point Settings, or by using the shortcuts:    
+Either type in the values in the [Point Settings](https://github.com/HypersonicSharkz/PaulMapper/wiki/Realtime-Curves#point-settings), or by using the shortcuts:    
 - hold down **alt+shift** and **scroll** to change the height, 
 - hold down **alt+crtl** and **scroll** to change the width,     
 ![scalescrolling](https://i.imgur.com/P9ZVzyQ.gif)
