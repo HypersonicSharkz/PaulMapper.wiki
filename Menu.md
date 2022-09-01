@@ -1,3 +1,5 @@
+**Press f10 to open the menu**
+
 # Menu Settings
 <img align="left" src="https://i.imgur.com/la4Rad0.jpg">
 
