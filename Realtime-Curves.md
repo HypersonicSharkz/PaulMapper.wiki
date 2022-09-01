@@ -2,7 +2,15 @@
 Press **F12** with at least two notes selected to create a real-time curve with moveable anchor points    
 More anchor points can be made by pressing **C** and deleted by clicking the mouse wheel while hovering over it   
 When done press **crtl+a** to unselect and finish the poodle     
-![Poodle Anchorpoint](https://i.imgur.com/Sr4smtd.gif)    
+
+This works with Notes, Bombs and Walls!    
+
+<img align="left" width=400px src="https://i.imgur.com/Sr4smtd.gif">    
+<img align="left" width=400px src="https://i.imgur.com/G2iPBng.gif">    
+<img align="left" width=400px src="https://i.imgur.com/BHEzFKp.gif">    
+<br clear="left">
+
+
 
 ## Color Gradient    
 If at least two notes are colored with chroma it will make a gradient between them    
