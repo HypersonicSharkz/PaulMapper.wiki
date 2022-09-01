@@ -3,7 +3,7 @@ Press **F12** with at least two notes selected to create a real-time curve with 
 More anchor points can be made by pressing **C** and deleted by clicking the mouse wheel while hovering over it   
 When done press **crtl+a** to unselect and finish the poodle     
 
-This works with Notes, Bombs and Walls!    
+Everything works with Notes, Bombs, and Walls!    
 
 <img align="left" width=400px src="https://i.imgur.com/Sr4smtd.gif">    
 <img align="left" width=400px src="https://i.imgur.com/G2iPBng.gif">    
