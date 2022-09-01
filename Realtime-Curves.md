@@ -8,8 +8,10 @@ When done press crtl+a to unselect and finish the poodle
 If at least two notes are colored with chroma it will make a gradient between them    
 ![Color Gradient](https://i.imgur.com/2LwvA6I.gif)
 
-## Transition
-
+## Forced Rotations
+If Rotate and Force are checked in the paul menu, the curve will use the rotations of the points to smoothly rotate each note in the poodle.    
+You can change the rotation either by typing in the value in the Point Settings or by holding down **Alt** and **scrolling**    
+![ForceRotations](https://i.imgur.com/5X63tKK.gif)
 
 
 # Point Settings
