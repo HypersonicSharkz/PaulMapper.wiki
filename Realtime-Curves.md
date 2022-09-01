@@ -1,7 +1,7 @@
 # Poodles
 Press **F12** with at least two notes selected to create a real-time curve with moveable anchor points    
 More anchor points can be made by pressing **C** and deleted by clicking the mouse wheel while hovering over it   
-When done press crtl+a to unselect and finish the poodle     
+When done press **crtl+a** to unselect and finish the poodle     
 ![Poodle Anchorpoint](https://i.imgur.com/Sr4smtd.gif)    
 
 ## Color Gradient    
