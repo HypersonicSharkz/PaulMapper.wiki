@@ -1,4 +1,4 @@
-### **Press f10 to open the menu**   
+## **Press f10 to open the menu**   
 Here you can change settings like precision
 See more ~here  
 
