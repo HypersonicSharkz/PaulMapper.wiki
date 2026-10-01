@@ -2,16 +2,10 @@
 
 Open the Menu by pressing the *Paul Mapper Menu* button ***(F10 by default)***. Or in the TAB menu.
 
-<table>
-<tr>
-<td width="50%" valign="top">
-
-<img src=PaulMapperSettings.png width="500" />
-
-</td>
-<td width="50%" valign="top">
+<img src=PaulMapperSettings.png />
 
 ## General Settings
+
 <details>
 <summary>
 
@@ -227,5 +221,3 @@ To get an idea of how these curves behave take look at: https://easings.net/
 
 </details>
 
-
-</td>
