@@ -1,10 +1,8 @@
 # PaulMapper Wiki
-* [Quick Start][home]
-* [Menu][menu]
-* [Realtime Curves][realtime]
-* [Cheat Sheet][cheatsheet]
+* [Getting Started][home]
+* [Menu Settings][menu]
+* [Curve Point][curvepoint]
 
-[home]: https://github.com/HypersonicSharkz/PaulMapper/wiki/Quickstart
+[home]: https://github.com/HypersonicSharkz/PaulMapper/wiki
 [menu]: https://github.com/HypersonicSharkz/PaulMapper/wiki/Menu
-[realtime]: https://github.com/HypersonicSharkz/PaulMapper/wiki/Realtime-Curves
-[cheatsheet]: https://github.com/HypersonicSharkz/PaulMapper/wiki/Cheat-Sheet
+[curvepoint]: https://github.com/HypersonicSharkz/PaulMapper/wiki/CurvePoint

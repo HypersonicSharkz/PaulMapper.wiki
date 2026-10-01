@@ -1,16 +1,25 @@
-# Curve Point
-When generating a poodle from a selection, each note will be converted into a CurvePoint. These points dictate the shape of the poodle. More points can be added between the first and last by pressing the *Add Anchor Point* button ***(H by default)***.
+# Curve Points
 
-When clicking one of these point, a secondary menu will open containing details about the Curve Point.
+When generating a poodle from a selection, each selected note is converted into a **Curve Point**. These points determine the shape and properties of the generated poodle.
 
-![alt text](image-13.png)
+Additional points can be inserted between the first and last points by pressing the **Add Anchor Point** button (**H** by default).
 
-| Variable  | Description | Example |
-| -- | -- | -- |
-| X,Y Position | Position of the Curve Point |
-| Color | The color of the poodle at the selected Curve Point. Lerps between each color point. | <img src="image-14.png" width=800/> |
-| Width, Height, Lenght | The X,Y, and Z scale of the poodle at the Curve Point. Like Color, will Lerp between the values over the time of the poodle. **Only works for Walls.** | <img src="image-15.png" width=600/> |
-| Cut Direction | Only works for Notes and when *Use Note Rotations* ---- is turned on in the Paul Mapper Menu. Sets the cut direction of the note at the selected Curve Point. | |
-| Dot Point | Makes the Curve Point act as a Transition Point. More info ---- | <img src="image-16.png" width=600/> |
-| Dot Length | How "many" dot notes will used for the transition. More info ---- | |
-| Rotation | Only visible when selecting Walls. Like with size, the poodle will Lerp between the rotation of each Curve Point. Use the *Rotate* Buttons ***(Alt+Arrow-Keys by default)*** to change the roation of the selected Curve Point. | <img src="image-17.png" width=600/> |
+Clicking a Curve Point opens a secondary menu containing its settings and properties.
+
+![Curve Point Menu](image-13.png)
+
+## Curve Point Properties
+
+The following table describes the available Curve Point properties.
+
+| Variable | Description | Example |
+|:---|:---|:---:|
+| **X, Y Position** | Determines the position of the Curve Point. | |
+| **Color** | Determines the color of the poodle at the selected Curve Point. Colors are linearly interpolated (lerped) between each point. | ![Color](image-14.png) |
+| **Width, Height, Length** | Determines the X, Y, and Z scale of the poodle at the selected Curve Point. Like Color, these values are linearly interpolated over the length of the poodle. **Only works for Walls.** | ![Scale](image-15.png) |
+| **Cut Direction** | Determines the cut direction of the note at the selected Curve Point. **Only works for Notes** and requires **Use Note Rotations** to be enabled in the [Paul Mapper Menu – Note Settings](Menu.md#6---use-note-rotations). | |
+| **Dot Point** | Makes the selected Curve Point act as a transition point. See [Transition Settings](Menu.md#tansition-settings) for more information. | ![Dot Point](image-16.png) |
+| **Dot Length** | Determines how many dot notes are used for the transition at the selected Curve Point. See [Transition Time](Menu.md#10---transistion-time) for more information. | |
+| **Rotation** | Only visible when selecting Walls. Determines the rotation of the wall at the selected Curve Point. The poodle will linearly interpolate between the rotations of its Curve Points. Use the **Rotate** buttons (**Alt + Arrow Keys** by default) to change the rotation of the selected Curve Point. | ![Rotation](image-17.png) |
+
+---

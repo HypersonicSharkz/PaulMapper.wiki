@@ -1,223 +1,174 @@
-# Menu Settings
+# Paul Mapper – Menu Settings
 
-Open the Menu by pressing the *Paul Mapper Menu* button ***(F10 by default)***. Or in the TAB menu.
+Open the menu by pressing the **Paul Mapper Menu** button (**F10** by default), or through the **TAB menu**.
 
-<img src=PaulMapperSettings.png />
+![Paul Mapper Settings](PaulMapperSettings.png)
 
-## General Settings
+---
 
-<details>
-<summary>
+# General Settings
 
-### 1 - Selection Information
-</summary>
+### 1. Selection Information
 
-**Lenght** - Shows the time between first and last note in selection.
+Displays information about the currently selected notes.
 
-**Swing Speed** - Average swing speed calculated as sum of distances over the length of the selection.
+- **Length** – Shows the time between the first and last note in the selection.
+- **Swing Speed** – Calculates the average swing speed by dividing the total distance travelled by the length of the selection.
+  - Useful for maintaining a consistent swing speed across poodles.
 
-- Can be used to keep a consistent swing speed across poodles.
+Both values change color from **green to red** based on what generally works well. These colors are intended as guidelines only.
 
-Both will change color from green to red based on what generally works well, but this is intended only as a guideline.
+### 2. Precision
 
-</details>
+Controls the distance between each note in the generated poodle.
 
-<details>
-<summary>
+- **NPS (Notes Per Second)** – Determines the note density of the poodle.
 
-### 2 - Precision
+### 3. End Precision
 
-</summary>
+When enabled, the poodle's note density changes linearly from the initial Precision value to the specified End Precision value over the length of the poodle.
 
-Changes the distance between each note of the generated poodle.
+**Example:** Start Precision 16 → End Precision 8
 
-**NPS** - Density of the poodle in Notes Per Second
+![End Precision Example](image-2.png)
 
-</details>
+### 4. Note Rotation
 
-<details>
-<summary>
+When disabled, all notes in the poodle retain the rotation of the first note.
 
-### 3 - End Precision
-</summary>
+When enabled, notes dynamically rotate to point towards the next note.
 
-If the checkbox is ticked, the poodle's density will change linearly from the initial value to this value over the length of the poodle.
+| Without Rotation | With Rotation |
+|:---:|:---:|
+| ![Without Rotation](image.png) | ![With Rotation](image-1.png) |
 
-Example with Start Precison 16 and End Precision 8 |
-:-------------------------:|
-<img src="image-2.png" width="400">
+---
 
-</details>
+# Note Settings
 
-<details>
-<summary>
+### 5. Vibro
 
-### 4 - Note Rotation
-</summary>
+When enabled, every note alternates between **up and down**.
 
-If unticked, all notes in the poodle will keep the rotation of the first note, instead of dynamically rotating to point towards the next note.
+**Recommended:** Use with **Rotate** turned off.
 
-Without Rotation             |  With Rotation
-:-------------------------:|:-------------------------:
-<img src="image.png" width="200">  |  <img src="image-1.png" width="200">
+**Example:**
 
-</details>
+![Vibro Example](image-3.png)
 
-## Note Settings
+### 6. Use Note Rotations
 
-<details>
-<summary>
+Instead of dynamically rotating notes to point towards the next note, this option linearly interpolates between the rotations of the curve points.
 
-### 5 - Vibro
-</summary>
+> [!IMPORTANT]
+> This option only works when **Rotate** is enabled.
 
-If ticked, will make every note alternate between up and down. Best used with "**Rotate**" turned off.
+Curve Point rotations can be modified while editing. For more information, see [Curve Points – Cut Direction.](CurvePoint.md#curve-point-properties)
 
-Example |
-:-------------------------:|
-<img src="image-3.png" width="400">
+| Selected Notes | Generated Poodle |
+|:---:|:---:|
+| ![Selected Notes](image-4.png) | ![Generated Poodle](image-5.png) |
 
-</details>
+### 7. Scale Notes
 
-<details>
-<summary>
+*Description not yet available.*
 
-### 6 - Use Note Rotations
-</summary>
+### 8. Create Arc
 
-Will linearly interpret between the rotation of the curve points instead of dynamically rotating to point towards the next note. **Will only work with Rotate on**
+Creates an arc between two or more selected notes.
 
-The curve point rotations can be modified while editing, see ----
+Unlike the default CM arc button, this also works with precision-rotated notes, such as those at the end of poodles.
 
-Selected Notes             |  The Generated Poodle
-:-------------------------:|:-------------------------:
-<img src="image-4.png" width="200"> | <img src="image-5.png" width="200">
+**Additional functionality:**
+- Hold **Shift** to create a straight arc between the selected notes.
+- Useful for adding arcs between all notes of a poodle.
 
-</details>
+> [!NOTE] 
+> Arcs disable pre-swing and post-swing scoring for affected notes.
 
-<details>
-<summary>
+### 9. World Rotation
 
-### 7 - Scale Notes
-</summary>
+When using **90° or 360° mapping**, a note's actual position also depends on the world rotation.
 
+When enabled, this option attempts to adjust dynamically calculated note rotations to account for changes in world rotation throughout the poodle.
 
+**Only applies to 90° and 360° mapping.**
 
-</details>
+---
 
-<details>
-<summary>
+# Transition Settings
 
-### 8 - Create Arc
-</summary>
+### 10. Transition Time
 
-Creates an arc between two or more selected notes. This, unlike the default CM arc button, works for precision rotated notes as well, such as end of poodles.
+When creating a poodle using one or more dot notes, some notes before and after each dot note are converted into dot notes as well.
 
-Holding down shift will make the arc straight between the selected notes. Useful for adding arcs between all notes of a poodle. 
+This gives the player time to change swing direction without bad-cutting.
 
-> [!NOTE]
-> Arcs remove post and pre-swing scoring for notes.
+**Transition Time** determines how many dot notes are used for the transition.
 
-</details>
+Additional functionality:
+- Individual curve points can be converted into dot points.
+- Transition Time can be adjusted separately for each curve point.
 
-<details>
-<summary>
+For more information, see [Curve Points – Dot Point and Dot Length.](CurvePoint.md#curve-point-properties)
 
-### 9 - World Rotation
-</summary>
+| Selected Note | Generated Poodle |
+|:---:|:---:|
+| ![Selected Note](image-7.png) | ![Generated Poodle](image-6.png) |
 
-When using 90° or 360° mapping, the notes "actual" position depends on the world rotation as well. Having this ticked will try to adjust the dynamically calculated note rotation to accomondate the world rotatation changes during the poodle.
+### 11. Transition Rotation
 
-Only used for 90° or 360° mapping.
+Determines whether dot notes during the transition rotate individually or are forced to share the same rotation.
 
-</details>
+This is rarely needed, but can help the player identify when they can begin changing swing direction.
 
-## Tansition Settings
+| Without Rotation | With Rotation |
+|:---:|:---:|
+| ![Without Rotation](image-8.png) | ![With Rotation](image-6.png) |
 
-<details>
-<summary>
+### 12. Transition Arcs
 
-### 10 - Transistion Time
-</summary>
+Determines whether arcs are added from the beginning of the transition to the end of the poodle.
 
-When creating a poodle using one or more dot notes, some notes before and after each dot note will be turned into dot notes, giving the player time to change swing direction without bad-cutting. 
+Arcs disable pre-swing and post-swing scoring, making changes in swing direction less impactful when full-swinging.
 
-The transition time is how "many" dot notes will used for the transition.
+---
 
-A curve point can always be turned into a dot point, and transition time change per point, see ----.
+# Wall Settings
 
+### 13. Fake Walls
 
-Selected Note           |  Generated Poodle
-:-------------------------:|:-------------------------:
-<img src="image-7.png" width="200"> | <img src="image-6.png" width="200">
+Enables fake custom data on the noodle extensions of all wall poodles.
 
-</details>
+Walls marked as fake **do not damage the player**.
 
-<details>
-<summary>
+### 14. Rotation Precision
 
-### 11 - Transition Rotation
-</summary>
+Determines the number of degrees to rotate selected walls or wall curve points when using the rotation keybinds.
 
-Whether to rotate the dot notes during the transition, or force them to all be the same. Rarely used, but can help the player identify when they can begin changing swing direction.
+**Default keybind:** `Alt + Arrow Keys`
 
-Without Rotation          |  With Rotation
-:-------------------------:|:-------------------------:
-<img src="image-8.png" width="200"> | <img src="image-6.png" width="200">
+For information about editing individual wall Curve Point rotations, see [Curve Points – Rotation.](CurvePoint.md#curve-point-properties)
 
-</details>
+---
 
-<details>
-<summary>
+# Quick Menu
 
-### 12 - Transition Arcs
-</summary>
+### 15. Quick Menu
 
-Whether to add arcs from start of transition till end of poodle. Arcs disable post and pre-swing scoring, making the change in swing direction less impactful on fullswinging.
+When enabled, an additional menu opens whenever exactly **two notes or walls** are selected.
 
-</details>
+> [!WARNING] 
+> This feature should generally be avoided when working with notes, but is perfectly fine for wall art.
 
-## Wall Settings
+The Quick Menu contains several presets for generating a poodle between the two selected notes.
 
-<details>
-<summary>
+**Important:**
+- If **Rotate** is disabled, both notes must have the same cut direction.
 
-### 13 - Fake Walls
-</summary>
+![Quick Menu](image-9.png)
 
-Will give all wall poodles have the noodle extensions "fake" custom data. Walls marked as fake do not damage the player.
+To get a better understanding of how the different curve presets behave, check out:
 
-</details>
-
-<details>
-<summary>
-
-### 14 - Rotation Precision
-</summary>
-
-The degrees to rotate (a) selected wall(s) or wall curve point when using the Rotate keybinds, ***default: alt+arrow-keys***.
-
-</details>
-
-<details>
-<summary>
-
-### 15 - Quick Menu
-</summary>
-
-If ticked, another menu will open when selecting exactly two notes or walls. 
-
-> [!WARNING]
-> This should usally be avoided for notes, but perfectly fine for some wall art.
-
-Contains a few different "presets" for generating a poodle between the notes.
-If rotate is set to false, both notes must have the same cut direction.
-
-![alt text](image-9.png)
-
-To get an idea of how these curves behave take look at: https://easings.net/
-
-
-
-</details>
+[**Easings.net – Easing Functions Cheat Sheet**](https://easings.net/)
 
