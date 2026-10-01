@@ -13,7 +13,7 @@ More points can be added between the first and last by pressing the *Add Anchor 
 To finish editing the poodle, unselect everything by pressing ***Crtl+A***.
 
 >[!NOTE]
-> The density, and other settings can be changed in the [Paul Mapper Menu](Menu.md).
+> The density, and other settings can be changed in the [Paul Mapper Menu](https://github.com/HypersonicSharkz/PaulMapper/wiki/Menu).
 
 ## Keybinds
 Most keybinds can be changed in the ChroMapper Keybind Settings

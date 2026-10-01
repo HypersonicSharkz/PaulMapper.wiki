@@ -63,7 +63,7 @@ Instead of dynamically rotating notes to point towards the next note, this optio
 > [!IMPORTANT]
 > This option only works when **Rotate** is enabled.
 
-Curve Point rotations can be modified while editing. For more information, see [Curve Points – Cut Direction.](CurvePoint.md#curve-point-properties)
+Curve Point rotations can be modified while editing. For more information, see [Curve Points – Cut Direction.](https://github.com/HypersonicSharkz/PaulMapper/wiki/CurvePoint#curve-point-properties)
 
 | Selected Notes | Generated Poodle |
 |:---:|:---:|
@@ -110,7 +110,7 @@ Additional functionality:
 - Individual curve points can be converted into dot points.
 - Transition Time can be adjusted separately for each curve point.
 
-For more information, see [Curve Points – Dot Point and Dot Length.](CurvePoint.md#curve-point-properties)
+For more information, see [Curve Points – Dot Point and Dot Length.](https://github.com/HypersonicSharkz/PaulMapper/wiki/CurvePoint#curve-point-properties)
 
 | Selected Note | Generated Poodle |
 |:---:|:---:|
@@ -148,7 +148,7 @@ Determines the number of degrees to rotate selected walls or wall curve points w
 
 **Default keybind:** `Alt + Arrow Keys`
 
-For information about editing individual wall Curve Point rotations, see [Curve Points – Rotation.](CurvePoint.md#curve-point-properties)
+For information about editing individual wall Curve Point rotations, see [Curve Points – Rotation.](https://github.com/HypersonicSharkz/PaulMapper/wiki/CurvePoint#curve-point-properties)
 
 ---
 
