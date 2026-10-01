@@ -1,19 +1,20 @@
-**Press f10 to open the menu**   
-Here you can change settings like precision
-See more [Here](https://github.com/HypersonicSharkz/PaulMapper/wiki/Menu#menu-settings) 
+# Quickstart
+Start creating a poodle by selecting two or more notes, then pressing the *Create Poodle* button ***(F12 by default)***.
 
-**Select two identical notes and press f9 to create a normal paul**    
-![Normal Paul](https://i.imgur.com/WkS0ITR.gif)    
+This works for both Notes, Bombs, and Walls.
 
-**Select two or more notes and press f12 to create a poodle**    
-![Simple Poodle](https://i.imgur.com/nQMPOQt.gif)    
-Now you can drag around the pink points to change the curve    
-More details can be found [Here](https://github.com/HypersonicSharkz/PaulMapper/wiki/Realtime-Curves#poodles)   
+Selected Notes | After pressing *Create Poodle*
+:-------------------------:|:-------------------------:
+![alt text](image-12.png) | ![alt text](image-11.png)
 
+You can now modify the shape of the poodle by dragging around the spheres (Curve Points). Each note in the original selection will be converted into a curve point. 
+More points can be added between the first and last by pressing the *Add Anchor Point* button ***(H by default)***.
 
-**Quick Menu**    
-By selecting only two notes a quick menu will appear to the right of the normal menu.    
-Contains a few different "presets" for how the curve will look. Most commonly used are SineOut and CubicOut    
-If rotate is set to false, both notes must have the same cut direction.    
-![Quick menu](https://camo.githubusercontent.com/16e02610c230a36ef122a4bfdb166d5ab29188f133d131e239abbcdb8458f6d3/68747470733a2f2f692e696d6775722e636f6d2f4c4875666f39522e6a7067)    
-To get an idea of how these curves behave take look at: https://easings.net/
+To finish editing the poodle, unselect everything by pressing ***Crtl+A***.
+
+>[!NOTE]
+> The density, and other settings can be changed in the [Paul Mapper Menu](https://github.com/HypersonicSharkz/PaulMapper/wiki/Menu).
+
+## Keybinds
+Most keybinds can be changed in the ChroMapper Keybind Settings
+![alt text](image-10.png)
